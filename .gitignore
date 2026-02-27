@@ -1,0 +1,22 @@
+# Environment
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output
+output/
+*.png
+*.jpg
+*.jpeg
+
+# IDE
+.idea/
+.vscode/
