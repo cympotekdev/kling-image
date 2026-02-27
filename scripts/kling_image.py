@@ -61,7 +61,7 @@ def generate_t2i(prompt: str, output: str,
     print(f"Generating (t2i) ...")
 
     result = fal_client.subscribe(
-        "fal-ai/kling-image/v3",
+        "fal-ai/kling-image/v3/text-to-image",
         arguments={
             "prompt": prompt,
             "resolution": resolution,
@@ -81,7 +81,7 @@ def generate_multi(prompt: str, image_paths: list[str], output: str,
     print(f"Generating (multi, {len(image_urls)} images) ...")
 
     result = fal_client.subscribe(
-        "fal-ai/kling-image/v3/multi-image",
+        "fal-ai/kling-image/v3/multi-image-to-image",
         arguments={
             "prompt": prompt,
             "image_urls": image_urls,
